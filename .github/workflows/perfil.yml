@@ -1,0 +1,49 @@
+name: Perfil (banner e cobrinha)
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # todo dia, 03:00 em Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - perfil.json
+      - scripts/banner.py
+      - assets/arte-figura.svg
+      - .github/workflows/perfil.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: perfil
+  cancel-in-progress: true
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Banner a partir do perfil.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/banner.py dist/banner.svg
+
+      - name: Cobrinha das contribuições
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=#e8833a
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#f0a04b
+
+      - name: Publicar na branch output
+        working-directory: dist
+        run: |
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Perfil de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" output

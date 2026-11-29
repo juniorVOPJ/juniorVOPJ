@@ -1,0 +1,43 @@
+{
+  "_leia": "Edite este arquivo para mudar o banner. Cada seção vira um bloco [Título]; cada item é [chave, valor]. Ao salvar na main, o GitHub Actions gera o banner de novo. Valores automáticos: {uptime}, {repos}, {seguidores}, {contribuicoes}.",
+  "usuario": "juniorVOPJ",
+  "uptime_desde": "1979-04",
+  "secoes": [
+    {
+      "titulo": "juniorVOPJ@zyfr",
+      "itens": [
+        ["OS", "Kali, Ubuntu, macOS"],
+        ["Uptime", "{uptime}"],
+        ["Host", "ZYFR LTDA · Brasília, BR"],
+        ["Kernel", "Software Engineering & Cyber Defense"],
+        ["Shell", "CREA-GO · C|EH · C|ND · Digital Forensics"],
+        ["IDE", "VSCode, Vi, Sublime"]
+      ]
+    },
+    {
+      "titulo": "Languages",
+      "itens": [
+        ["Programming", "C++, Python, Go, Java, JavaScript, TypeScript, PHP, Assembly"],
+        ["Computer", "HTML, CSS, JSON, XML, LaTeX, YAML, Markdown"],
+        ["Spoken", "English, Portuguese, Spanish"]
+      ]
+    },
+    {
+      "titulo": "Hobbies",
+      "itens": [
+        ["Software", "Develop, RPAs, Automation, Hack and Crack, Artificial Intelligence, Computer Vision"],
+        ["Hardware", "IoT, UAVs, BadUSB, Guns, Cellebrite"],
+        ["Others", "Digital Music Maker"]
+      ]
+    },
+    {
+      "titulo": "Contact",
+      "itens": [
+        ["GitHub", "juniorVOPJ · {repos} repos · {contribuicoes} contributions/yr"],
+        ["LinkedIn", "juniorvopj"],
+        ["Web", "vilmojr.com.br · zyfr.com.br"]
+      ]
+    }
+  ],
+  "citacao": "But we are hackers and hackers have black terminals with green font colors!"
+}
