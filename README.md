@@ -65,6 +65,10 @@ Produtos e sistemas que construo com a equipe da **[ZYFR LTDA](https://zyfr.com.
 | 🧠 | **ZYFR-AI** · [servidor](https://github.com/ZYFR-LTDA/zyfr-ai-servidor) | Assistente de IA em pt-BR, local ou hospedado, com agente de programação, MCP e mensageria |
 | 🕵️ | **ZYFR FORENSICS** | Suíte forense cifrada: casos, cadeia de custódia, laudo timbrado e assinatura ICP-Brasil |
 | 🐧 | **Asfixia Linux** | Distribuição forense baseada em Debian, com ISOs amd64 e arm64 |
+| ✉️ | **[Mail Suite](https://mailsuite.com.br)** | Rastreamento de aberturas e cliques de e-mail, com relatório pericial em cadeia de hash assinada |
+| 🧾 | **ZYFR ERP** | ERP web para varejo, roda em VPS ou cPanel (Laravel 12, React e TypeScript) |
+| 🏠 | **ZYFR-DESIGN** | Editor de plantas 2D com interiores em 3D, orçamento de obra e pré-dimensionamento estrutural |
+| 🤖 | **D.A.R.Y.L** | Assistente da casa conectada: sensores Zigbee, regras de segurança e conversa por IA local |
 | 🧩 | **[FY-CMS](https://zyfr.com.br/solucao/fy-cms)** | O CMS da casa: site e painel num só sistema, com IA embutida e sem plugins |
 | 📸 | **[FY-CAPTURE](https://zyfr.com.br/solucao/fy-capture)** | Captura de página com hash, carimbo de tempo e laudo |
 | 🔥 | **Operação FÊNIX** | Infraestrutura offline e replicável para quando tudo cai |
